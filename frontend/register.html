@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="auth-conteiner">
+    <div class="auth-container">
         <div class="brand-section">
             <div class="brand-icon">AI</div>
             <h1>Student Performance </h1>
@@ -16,7 +16,47 @@
                 <span>Smart Learning</span>
                 <span>AI Prediction</span>
             </div>
+
+            <div class="auth-card">
+                <h2>Create Account</h2>
+                <p>Register to explore your academic performance.</p>
+
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label>Username</label>
+                        <input type="text" id="regUsername" placeholder="Create a username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Password</label>
+                        <input type="password" id="regPassword" placeholder="Create a password" minlength="8" required>
+                    </div>
+
+                    <p id="registerMessage" class="message"></p>
+
+                    <button type="submit" class="auth-btn"> 
+                        Create Account
+                    </button>
+                </form>
+
+                <p class="switch-page">
+                    Already have an account?
+                    <a href="login.html">Login Here</a>
+                </p>
+
+                <div class="college-name">
+                    Institute of Engineering & Management
+                </div>
+            </div>
+
         </div>
+
+        <script src="script.js"></script>
 
         
     </div>
