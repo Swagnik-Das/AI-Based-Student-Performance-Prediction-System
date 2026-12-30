@@ -69,14 +69,14 @@ body {
 .auth-card {
     margin-top: 30px;
     background: white;
-    padding: 35px;
+    padding: 25px;
     border-radius: 23px;
     box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
 }
 .auth-card h2 {
-    margin-top: 8px;
     color: #172b4d;
     font-size: 30px;
+    margin-bottom: 8px;
 }
 
 .auth-card p {
@@ -86,13 +86,13 @@ body {
 }
 
 .form-group {
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .form-group label {
     color: #26364d;
     font-size: 14px;
-    display: block;
+    display: block; 
     font-weight: 600;
     margin-bottom: 8px;
 }
@@ -102,7 +102,52 @@ body {
     padding: 13px;
     border: 1px solid #dce3ed;
     border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
 }
+
+.form-group input:focus {
+    border-color: #2476c4;
+    box-shadow: 0 0 o 3px rgba(36, 118, 196, 0.12);
+
+}
+
+.auth-btn {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(90deg, #1769aa, #278bd1);
+    color: white;
+    border: none;
+    border-radius: 9px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-btn:hover {
+    transform: translate(-2px);
+    box-shadow: 0 6px 15px rgba(23, 105, 170, 0.3);
+}
+
+.switch-page {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 13px;
+    color: #718096;
+}
+
+.switch-page a {
+    color: #1769aa;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+
+
+
 
 
 
